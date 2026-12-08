@@ -36,7 +36,7 @@
 
 <!-- wp:group {"className":"rh-book-note","layout":{"type":"flex","flexWrap":"wrap","verticalAlignment":"center"}} -->
 <div class="wp-block-group rh-book-note"><!-- wp:paragraph {"textColor":"ink-soft"} -->
-<p class="has-ink-soft-color has-text-color">That line is the subtitle of my memoir, <em>A God Awful God</em>, out December 8. The opening scene is free.</p>
+<p class="has-ink-soft-color has-text-color">That line is the subtitle of my memoir, <em>A God Awful God</em>, out now. The opening scene is free.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons -->
