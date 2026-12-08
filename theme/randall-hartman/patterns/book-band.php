@@ -26,7 +26,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"rh-kicker"} -->
-<p class="rh-kicker">A memoir · Seven Lanterns Press · December 8, 2026</p>
+<p class="rh-kicker">A memoir · Seven Lanterns Press · Available Now</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"on-dark-soft"} -->
@@ -40,12 +40,12 @@
 <!-- /wp:group -->
 
 <!-- wp:buttons -->
-<div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://randall-hartman-kao4zj.subscribepage.io" target="_blank" rel="noreferrer noopener">Read the opening scene free</a></div>
+<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"paper","textColor":"night"} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-night-color has-paper-background-color has-text-color has-background wp-element-button" href="https://randall-hartman-kao4zj.subscribepage.io" target="_blank" rel="noreferrer noopener">Read the opening scene free</a></div>
 <!-- /wp:button -->
 
-<!-- wp:button {"backgroundColor":"paper","textColor":"night"} -->
-<div class="wp-block-button"><a class="wp-block-button__link has-night-color has-paper-background-color has-text-color has-background wp-element-button" href="https://www.amazon.com/dp/B0HQDMZQ6B" target="_blank" rel="noreferrer noopener">Pre-order on Amazon</a></div>
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://www.amazon.com/dp/B0HQDMZQ6B" target="_blank" rel="noreferrer noopener">Purchase on Amazon</a></div>
 <!-- /wp:button -->
 
 <!-- wp:button {"className":"is-style-text-link"} -->

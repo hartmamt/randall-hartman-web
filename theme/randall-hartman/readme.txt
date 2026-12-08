@@ -17,6 +17,11 @@ WordPress editor. Reusable sections live under Patterns > Randall Hartman.
 
 == Changelog ==
 
+= 1.0.11 =
+* Launch day: "Available Now" instead of the December 8 date (book band, Book page, top banner, home intro).
+* "Read the opening scene free" is the white button; Amazon is the gold button, now "Purchase on Amazon".
+* Book page: "the next four decades".
+
 = 1.0.10 =
 * Subscribe buttons (header, mobile menu, footer) open the new /subscribe/ page with the MailerLite "Stay Informed" form. New "Subscribe page" pattern.
 

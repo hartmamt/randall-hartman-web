@@ -28,11 +28,11 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"rh-kicker"} -->
-<p class="rh-kicker">A memoir · Seven Lanterns Press · December 8, 2026 · Kindle, paperback, hardback</p>
+<p class="rh-kicker">A memoir · Seven Lanterns Press · Available Now · Kindle, paperback, hardback</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"textColor":"on-dark-soft"} -->
-<p class="has-on-dark-soft-color has-text-color">When Randall Hartman was seven, he opened the family Bible and found God glaring from the clouds with lightning in His eyes. He spent the next six decades as a pastor, trying to make peace with that picture. This memoir follows how the picture changed: through ministry, doubt, a church trial in 2021, and a slow rearranging of who he believed God was for.</p>
+<p class="has-on-dark-soft-color has-text-color">When Randall Hartman was seven, he opened the family Bible and found God glaring from the clouds with lightning in His eyes. He spent the next four decades as a pastor, trying to make peace with that picture. This memoir follows how the picture changed: through ministry, doubt, a church trial in 2021, and a slow rearranging of who he believed God was for.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:group {"className":"rh-endorse","layout":{"type":"grid","minimumColumnWidth":"260px"}} -->
@@ -42,12 +42,12 @@
 <!-- /wp:group -->
 
 <!-- wp:buttons -->
-<div class="wp-block-buttons"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://randall-hartman-kao4zj.subscribepage.io" target="_blank" rel="noreferrer noopener">Read the opening scene free</a></div>
+<div class="wp-block-buttons"><!-- wp:button {"backgroundColor":"paper","textColor":"night"} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-night-color has-paper-background-color has-text-color has-background wp-element-button" href="https://randall-hartman-kao4zj.subscribepage.io" target="_blank" rel="noreferrer noopener">Read the opening scene free</a></div>
 <!-- /wp:button -->
 
-<!-- wp:button {"backgroundColor":"paper","textColor":"night"} -->
-<div class="wp-block-button"><a class="wp-block-button__link has-night-color has-paper-background-color has-text-color has-background wp-element-button" href="https://www.amazon.com/dp/B0HQDMZQ6B" target="_blank" rel="noreferrer noopener">Pre-order on Amazon</a></div>
+<!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://www.amazon.com/dp/B0HQDMZQ6B" target="_blank" rel="noreferrer noopener">Purchase on Amazon</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:column --></div>
